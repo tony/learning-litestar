@@ -13,8 +13,8 @@ was asked for.
 | ------------------------------ | -------------------------------------------- |
 | `src/app/__init__.py`         | Litestar app: `GET /`, GraphQL controller at `/graphql` |
 | `tests/test_app.py`           | End-to-end tests for both routes via `TestClient` |
-| `pyproject.toml`              | Project metadata; ruff, mypy, and pytest configuration |
-| `.github/workflows/tests.yml` | CI: ruff check, ruff format --check, mypy, pytest |
+| `pyproject.toml`              | Project metadata; ruff, ty, and pytest configuration |
+| `.github/workflows/tests.yml` | CI: ruff check, ruff format --check, ty, pytest |
 
 ## Which policy applies
 

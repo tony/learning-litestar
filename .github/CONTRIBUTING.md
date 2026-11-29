@@ -43,7 +43,7 @@ $ uv run ruff check .
 Type-check:
 
 ```console
-$ uv run mypy .
+$ uv run ty check --error-on-warning
 ```
 
 Test:
@@ -52,10 +52,9 @@ Test:
 $ uv run pytest
 ```
 
-CI (`.github/workflows/tests.yml`) runs exactly these four, but lint runs
-before format — `ruff check` then `ruff format --check`, then type-check,
-then test — against Python 3.14, plus `uv run py.test` as the test
-invocation — an alias for the same command. Every gate it runs has to pass
+The local type check targets Python 3.14. CI (`.github/workflows/tests.yml`)
+installs Python 3.15 and checks that language version. It runs lint,
+format verification, type checking, and the tests in that order. Every gate it runs has to pass
 before a change is done.
 
 Documentation is a gate, not a courtesy: `pyproject.toml` configures
